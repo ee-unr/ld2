@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Doble flecha · Celeste y rojo</title>
+  <style>@media (prefers-color-scheme: dark) { path:nth-of-type(2) { stroke: #f2776e; } }</style>
+  <path d="M5 6l9 10L5 26" fill="none" stroke="#479dc2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 6l9 10-9 10" fill="none" stroke="#bf3830" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
