@@ -1,5 +1,82 @@
 [
   {
+    "objectID": "practica/01.html",
+    "href": "practica/01.html",
+    "title": "Unidad 1",
+    "section": "",
+    "text": "La práctica se genera automáticamente a partir de archivos .qmd y .ipynb. No es necesario enumerarlos manualmente, porque en _quarto.yml se incluye:\nque incorpora todos los archivos con extensión .qmd o .ipynb dentro de la carpeta practica.",
+    "crumbs": [
+      "Práctica",
+      "Unidad 1"
+    ]
+  },
+  {
+    "objectID": "practica/01.html#suma",
+    "href": "practica/01.html#suma",
+    "title": "Unidad 1",
+    "section": "1 Suma",
+    "text": "1 Suma\n¿Cuánto es 2 + 2?",
+    "crumbs": [
+      "Práctica",
+      "Unidad 1"
+    ]
+  },
+  {
+    "objectID": "practica/01.html#resta",
+    "href": "practica/01.html#resta",
+    "title": "Unidad 1",
+    "section": "2 Resta",
+    "text": "2 Resta\n¿Cuánto es 2 - 2?",
+    "crumbs": [
+      "Práctica",
+      "Unidad 1"
+    ]
+  },
+  {
+    "objectID": "practica/03.html",
+    "href": "practica/03.html",
+    "title": "Unidad 3",
+    "section": "",
+    "text": "¿Por qué el siguiente bloque muestra solo un número como salida?\n\nfor i in range(3):\n    print(i)\n    break\n\n0",
+    "crumbs": [
+      "Práctica",
+      "Unidad 3"
+    ]
+  },
+  {
+    "objectID": "practica/03.html#programando",
+    "href": "practica/03.html#programando",
+    "title": "Unidad 3",
+    "section": "",
+    "text": "¿Por qué el siguiente bloque muestra solo un número como salida?\n\nfor i in range(3):\n    print(i)\n    break\n\n0",
+    "crumbs": [
+      "Práctica",
+      "Unidad 3"
+    ]
+  },
+  {
+    "objectID": "informacion/aprobacion.html",
+    "href": "informacion/aprobacion.html",
+    "title": "Aprobación",
+    "section": "",
+    "text": "Se explican los criterios de aprobación, regularidad y promoción. Se pueden incluir:\n\nPorcentaje de asistencia requerido.\nEntregas obligatorias y fechas clave.\nExámenes parciales y recuperatorios.\nModalidad de evaluación final.",
+    "crumbs": [
+      "Información",
+      "Aprobación"
+    ]
+  },
+  {
+    "objectID": "informacion/programa.html",
+    "href": "informacion/programa.html",
+    "title": "Programa",
+    "section": "",
+    "text": "Se describen los objetivos, competencias y contenidos generales del curso.",
+    "crumbs": [
+      "Información",
+      "Programa"
+    ]
+  },
+  {
     "objectID": "teoria/02_unidad/01_apunte.html",
     "href": "teoria/02_unidad/01_apunte.html",
     "title": "Unidad 2 - Apunte 1",
@@ -56,50 +133,6 @@
     ]
   },
   {
-    "objectID": "practica/02.html",
-    "href": "practica/02.html",
-    "title": "Unidad 2",
-    "section": "",
-    "text": "¿De qué color era el caballo blanco de San Martín?",
-    "crumbs": [
-      "Práctica",
-      "Unidad 2"
-    ]
-  },
-  {
-    "objectID": "practica/02.html#adivinanza",
-    "href": "practica/02.html#adivinanza",
-    "title": "Unidad 2",
-    "section": "",
-    "text": "¿De qué color era el caballo blanco de San Martín?",
-    "crumbs": [
-      "Práctica",
-      "Unidad 2"
-    ]
-  },
-  {
-    "objectID": "practica/03.html",
-    "href": "practica/03.html",
-    "title": "Unidad 3",
-    "section": "",
-    "text": "¿Por qué el siguiente bloque muestra solo un número como salida?\n\nfor i in range(3):\n    print(i)\n    break\n\n0",
-    "crumbs": [
-      "Práctica",
-      "Unidad 3"
-    ]
-  },
-  {
-    "objectID": "practica/03.html#programando",
-    "href": "practica/03.html#programando",
-    "title": "Unidad 3",
-    "section": "",
-    "text": "¿Por qué el siguiente bloque muestra solo un número como salida?\n\nfor i in range(3):\n    print(i)\n    break\n\n0",
-    "crumbs": [
-      "Práctica",
-      "Unidad 3"
-    ]
-  },
-  {
     "objectID": "proyectos/grupal.html",
     "href": "proyectos/grupal.html",
     "title": "Proyecto grupal",
@@ -108,6 +141,18 @@
     "crumbs": [
       "Proyectos",
       "Proyecto grupal"
+    ]
+  },
+  {
+    "objectID": "recursos/ejemplos/clases.html",
+    "href": "recursos/ejemplos/clases.html",
+    "title": "Cómo crear una clase en Python",
+    "section": "",
+    "text": "Se pueden incluir ejemplos de código.\nclass Persona:\n    def __init__(self, nombre, edad):\n        self.nombre = nombre\n        self.edad = edad\n\n    def saludar(self):\n        return f\"Hola, me llamo {self.nombre} y tengo {self.edad} años.\"\n\n    def es_mayor_de_edad(self):\n        return self.edad &gt;= 18\npersona = Persona(\"Matías\", 30)\npersona.saludar()\nHola, me llamo Matías y tengo 30 años.",
+    "crumbs": [
+      "Recursos",
+      "Ejemplos",
+      "Cómo crear una clase en Python"
     ]
   },
   {
@@ -123,14 +168,37 @@
     ]
   },
   {
-    "objectID": "informacion/aprobacion.html",
-    "href": "informacion/aprobacion.html",
-    "title": "Aprobación",
+    "objectID": "proyectos/individual.html",
+    "href": "proyectos/individual.html",
+    "title": "Proyecto individual",
     "section": "",
-    "text": "Se explican los criterios de aprobación, regularidad y promoción. Se pueden incluir:\n\nPorcentaje de asistencia requerido.\nEntregas obligatorias y fechas clave.\nExámenes parciales y recuperatorios.\nModalidad de evaluación final.",
+    "text": "Luego del proyecto grupal, podría realizarse un proyecto individual.",
+    "crumbs": [
+      "Proyectos",
+      "Proyecto individual"
+    ]
+  },
+  {
+    "objectID": "teoria/02_unidad/02_apunte.html",
+    "href": "teoria/02_unidad/02_apunte.html",
+    "title": "Unidad 2 - Apunte 2",
+    "section": "",
+    "text": "Este es un segundo apunte anidado, generado a partir de un archivo .qmd.",
+    "crumbs": [
+      "Teoría",
+      "Unidad 2",
+      "Unidad 2 - Apunte 2"
+    ]
+  },
+  {
+    "objectID": "informacion/calendario.html",
+    "href": "informacion/calendario.html",
+    "title": "Calendario",
+    "section": "",
+    "text": "En esta sección se puede incluir una tabla con el cronograma de las actividades del curso.\n\n\n\nSemana\nTema\nMaterial\n\n\n\n\n1\nIntroducción\nDiapositivas + notas\n\n\n2\nTema 2\nLectura recomendada\n\n\n3\nTema 3\nNotebook de ejemplo",
     "crumbs": [
       "Información",
-      "Aprobación"
+      "Calendario"
     ]
   },
   {
@@ -167,100 +235,32 @@
     ]
   },
   {
-    "objectID": "informacion/calendario.html",
-    "href": "informacion/calendario.html",
-    "title": "Calendario",
-    "section": "",
-    "text": "En esta sección se puede incluir una tabla con el cronograma de las actividades del curso.\n\n\n\nSemana\nTema\nMaterial\n\n\n\n\n1\nIntroducción\nDiapositivas + notas\n\n\n2\nTema 2\nLectura recomendada\n\n\n3\nTema 3\nNotebook de ejemplo",
-    "crumbs": [
-      "Información",
-      "Calendario"
-    ]
-  },
-  {
-    "objectID": "informacion/programa.html",
-    "href": "informacion/programa.html",
-    "title": "Programa",
-    "section": "",
-    "text": "Se describen los objetivos, competencias y contenidos generales del curso.",
-    "crumbs": [
-      "Información",
-      "Programa"
-    ]
-  },
-  {
-    "objectID": "recursos/ejemplos/clases.html",
-    "href": "recursos/ejemplos/clases.html",
-    "title": "Cómo crear una clase en Python",
-    "section": "",
-    "text": "Se pueden incluir ejemplos de código.\nclass Persona:\n    def __init__(self, nombre, edad):\n        self.nombre = nombre\n        self.edad = edad\n\n    def saludar(self):\n        return f\"Hola, me llamo {self.nombre} y tengo {self.edad} años.\"\n\n    def es_mayor_de_edad(self):\n        return self.edad &gt;= 18\npersona = Persona(\"Matías\", 30)\npersona.saludar()\nHola, me llamo Matías y tengo 30 años.",
-    "crumbs": [
-      "Recursos",
-      "Ejemplos",
-      "Cómo crear una clase en Python"
-    ]
-  },
-  {
-    "objectID": "proyectos/individual.html",
-    "href": "proyectos/individual.html",
-    "title": "Proyecto individual",
-    "section": "",
-    "text": "Luego del proyecto grupal, podría realizarse un proyecto individual.",
-    "crumbs": [
-      "Proyectos",
-      "Proyecto individual"
-    ]
-  },
-  {
-    "objectID": "practica/01.html",
-    "href": "practica/01.html",
-    "title": "Unidad 1",
-    "section": "",
-    "text": "La práctica se genera automáticamente a partir de archivos .qmd y .ipynb. No es necesario enumerarlos manualmente, porque en _quarto.yml se incluye:\nque incorpora todos los archivos con extensión .qmd o .ipynb dentro de la carpeta practica.",
-    "crumbs": [
-      "Práctica",
-      "Unidad 1"
-    ]
-  },
-  {
-    "objectID": "practica/01.html#suma",
-    "href": "practica/01.html#suma",
-    "title": "Unidad 1",
-    "section": "1 Suma",
-    "text": "1 Suma\n¿Cuánto es 2 + 2?",
-    "crumbs": [
-      "Práctica",
-      "Unidad 1"
-    ]
-  },
-  {
-    "objectID": "practica/01.html#resta",
-    "href": "practica/01.html#resta",
-    "title": "Unidad 1",
-    "section": "2 Resta",
-    "text": "2 Resta\n¿Cuánto es 2 - 2?",
-    "crumbs": [
-      "Práctica",
-      "Unidad 1"
-    ]
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Laboratorio de Datos 2",
     "section": "",
-    "text": "Ciclo de Formación Técnica - Estadística y Ciencia de Datos\n        \n        \n        \n          \n           \n          Facultad de Ciencias Económicas y Estadística (UNR)\n        \n        \n      \n      \n    \n  \n\n  \n  \n    \n  \n  \n\nNo hay resultados\n\n\n\n  \n    Docentes\n\n    \n\n    \n    \n        \n\n        Tomás Capretto\n        \n          \n          \n          \n            \n            tomas.capretto@fcecon.unr.edu.ar\n          \n          \n          \n        \n      \n    \n        \n\n        Germán Beltzer\n        \n          \n          \n          \n            \n            german.beltzer@fcecon.unr.edu.ar\n          \n          \n          \n        \n      \n    \n        \n\n        Juan Manuel Calle\n        \n          \n          \n          \n            \n            juanmanuel.calle@fcecon.unr.edu.ar\n          \n          \n          \n        \n      \n    \n    \n  \n\nNo hay resultados"
+    "text": "Laboratorio de Datos 2\n      \n\n      \n      \n        \n        \n          \n           \n          Ciclo de Formación Técnica - Estadística y Ciencia de Datos\n        \n        \n        \n          \n           \n          Facultad de Ciencias Económicas y Estadística (UNR)\n        \n        \n        \n          \n           \n          1º Cuatrimestre de 2027\n        \n        \n      \n      \n    \n  \n\n  \n  \n    \n  \n  \n\nNo hay resultados\n\n\n\n  \n    Docentes\n\n    \n\n    \n    \n        \n\n        Tomás Capretto\n        \n          \n          \n          \n            \n            tomas.capretto@fcecon.unr.edu.ar\n          \n          \n          \n        \n      \n    \n        \n\n        Germán Beltzer\n        \n          \n          \n          \n            \n            german.beltzer@fcecon.unr.edu.ar\n          \n          \n          \n        \n      \n    \n        \n\n        Juan Manuel Calle\n        \n          \n          \n          \n            \n            juanmanuel.calle@fcecon.unr.edu.ar\n          \n          \n          \n        \n      \n    \n    \n  \n\nNo hay resultados"
   },
   {
-    "objectID": "teoria/02_unidad/02_apunte.html",
-    "href": "teoria/02_unidad/02_apunte.html",
-    "title": "Unidad 2 - Apunte 2",
+    "objectID": "practica/02.html",
+    "href": "practica/02.html",
+    "title": "Unidad 2",
     "section": "",
-    "text": "Este es un segundo apunte anidado, generado a partir de un archivo .qmd.",
+    "text": "¿De qué color era el caballo blanco de San Martín?",
     "crumbs": [
-      "Teoría",
-      "Unidad 2",
-      "Unidad 2 - Apunte 2"
+      "Práctica",
+      "Unidad 2"
+    ]
+  },
+  {
+    "objectID": "practica/02.html#adivinanza",
+    "href": "practica/02.html#adivinanza",
+    "title": "Unidad 2",
+    "section": "",
+    "text": "¿De qué color era el caballo blanco de San Martín?",
+    "crumbs": [
+      "Práctica",
+      "Unidad 2"
     ]
   }
 ]
