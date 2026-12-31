@@ -2,13 +2,24 @@ project:
   type: website
   output-dir: _site
 
+brand:
+  light: _brand.yml
+
+# Para que quarto vigile las rutas del template durante el preview.
+ld2-templates:
+  - templates/front.yml
+  - templates/front.ejs
+  - templates/instructors.yml
+  - templates/instructors.ejs
+
 website:
-  title: "Curso"
-  description: "Una descripción breve del curso."
-  favicon: "imgs/favicon.png"
+  title: "Laboratorio de Datos 2"
+  description: "Materiales de Laboratorio de Datos 2 del Ciclo de Formación Técnica en Estadística y Ciencia de Datos (UNR)."
+  site-url: "https://ee-unr.github.io/ld2/"
+  favicon: "imgs/favicon.svg"
   page-navigation: true
   navbar:
-    title: "Curso"
+    title: "Laboratorio de Datos 2"
     pinned: true
     right:
       - text: Información
@@ -22,7 +33,8 @@ website:
       - text: Recursos
         file: recursos/tutoriales/instalacion_python.qmd
       - icon: github
-        href: none
+        href: https://github.com/ee-unr/ld2
+        aria-label: Repositorio de Laboratorio de Datos 2
   page-footer:
     right: "Esta página fue hecha con ❤️ y [Quarto](https://quarto.org/)."
 
@@ -62,6 +74,7 @@ format:
   html:
     theme: styles.scss
     toc: false
+    lightbox: true
     lang: es
     highlight-style: arrow-light
 

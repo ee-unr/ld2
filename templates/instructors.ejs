@@ -1,7 +1,7 @@
 ```{=html}
 <% for (const group of items) { %>
   <div class="instructors-details">
-    <h2 class="instructors-header"><%- group.header %></h2>
+    <h2 class="instructors-header"><%= group.header %></h2>
 
     <%
       const count = group.entries.length;
@@ -10,7 +10,7 @@
       if (count === 2) {
         lgClass = "g-col-lg-6";
       } else if (count === 3) {
-        lgClass = "g-col-lg-4";
+        lgClass = "g-col-xl-4";
       }
     %>
 
@@ -18,24 +18,28 @@
     <% for (const entry of group.entries) { %>
         <div class="g-col-12 g-col-md-6 <%= lgClass %>">
 
-        <p class="instructor-name"><%= entry.name %></p>
+        <h3 class="instructor-name"><%= entry.name %></h3>
         <ul>
           <% if (entry.role) { %>
           <li>
-            <i class="fa-solid fa-user"></i>
+            <i aria-hidden="true" class="bi bi-person-fill"></i>
             <%= entry.role %>
           </li>
           <% } %>
           <% if (entry.email) { %>
           <li>
-            <i class="fa-solid fa-envelope"></i>
-            <a href="mailto:<%- entry.email %>"><%= entry.email %></a>
+            <i aria-hidden="true" class="bi bi-envelope-fill"></i>
+            <a href="mailto:<%= entry.email %>"><%= entry.email %></a>
           </li>
           <% } %>
           <% if (entry.office_hours) { %>
           <li>
-            <i class="fa-solid fa-calendar"></i>
+            <i aria-hidden="true" class="bi bi-calendar3-fill"></i>
+            <% if (entry.link) { %>
+            <a href="<%= entry.link %>"><%= entry.office_hours %></a>
+            <% } else { %>
             <%= entry.office_hours %>
+            <% } %>
           </li>
           <% } %>
         </ul>

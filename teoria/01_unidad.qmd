@@ -1,7 +1,7 @@
 ---
 title: Unidad 1
 toc: true
-toc-dept: 2
+toc-depth: 2
 ---
 
 Apunte de la primera unidad, generada a partir de un archivo `.qmd`.

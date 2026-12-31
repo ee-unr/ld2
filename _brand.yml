@@ -1,7 +1,7 @@
 color:
   palette:
+    blue: "#479dc2"
     white: "#ffffff"
-    blue: "#699cc5"
     blue-light: "#cddeec"
     blue-dark: "#233a4c"
     red: "#bf3830"
@@ -35,39 +35,12 @@ typography:
 defaults:
   bootstrap:
     defaults:
-      # General text color
-      body-font-color: $brand-gray-800
-
-      # General links
-      link-font-color: $brand-red
-      link-font-color-hover: $brand-red-light
-      link-font-color-active: $brand-red-dark
-
-      # Navbar styles
-      navbar-font-family: Roboto Slab
-      navbar-background-color: $brand-blue
-      navbar-font-color: $brand-white
-      navbar-font-color-hover: $brand-blue-light
-      navbar-font-color-active: $brand-blue-dark
-
-      navbar-decoration-color-hover: $brand-blue  # "Invisible"
-      navbar-decoration-color-active: $brand-blue # "Invisible"
-
-      # Footer styles
-      footer-background-color: $brand-gray-600
-      footer-font-color: $brand-gray-100
-      footer-link-color: $brand-gray-100
-      footer-link-color-hover: $brand-white
-
-      # Sidebar
-      sidebar-font-color: $brand-gray-600
-      sidebar-link-font-color: $brand-gray-600
-      sidebar-link-font-color-hover: $brand-gray-300
-      sidebar-link-font-color-active: $brand-gray-900
-      sidebar-link-text-decoration: underline
-      sidebar-link-text-decoration-thickness: 1px
-      sidebar-code-color: $brand-gray-600
-
-      # Pagination links
-      pagination-font-color: $brand-gray-800
-      pagination-font-color-hover: $brand-gray-600
+      body-color: $brand-gray-800
+      link-color: $brand-red
+      link-hover-color: $brand-red-light
+      navbar-bg: $brand-blue
+      navbar-fg: $brand-white
+      footer-bg: $brand-gray-600
+      footer-fg: $brand-gray-100
+      sidebar-fg: $brand-gray-600
+      toc-color: $brand-gray-900
