@@ -3,7 +3,7 @@
   <g stroke="#479dc2">
     <path d="M32 105 C80 105 56 37 112 37 H192 C248 37 224 105 272 105"/>
     <circle cx="112" cy="37" r="13" fill="white"/>
-    <circle cx="192" cy="37" r="13" fill="#cddeec"/>
+    <circle cx="192" cy="37" r="13" fill="white"/>
   </g>
   <g stroke="#bf3830">
     <path d="M112 105 C160 105 136 173 192 173 H272 C328 173 304 105 352 105"/>
@@ -14,8 +14,7 @@
     <path d="M32 105 H352"/>
     <circle cx="32" cy="105" r="14"/>
     <circle cx="112" cy="105" r="14"/>
-    <circle cx="192" cy="105" r="14" fill="#233a4c"/>
     <circle cx="272" cy="105" r="14"/>
-    <circle cx="352" cy="105" r="14" fill="#479dc2"/>
+    <circle cx="352" cy="105" r="14"/>
   </g>
 </svg>
