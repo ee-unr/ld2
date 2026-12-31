@@ -16,6 +16,7 @@ a:active { color: $brand-red-dark; }
 // Navegación
 .navbar {
   font-family: "Roboto Slab", serif;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
 
   .navbar-title { font-size: 1.6rem; color: $navbar-fg; }
   .nav-link { font-size: 1.2rem; color: $navbar-fg; }
@@ -45,12 +46,25 @@ a:active { color: $brand-red-dark; }
   }
 }
 
-.sidebar-item-container a:is(:hover, :focus-visible) {
-  color: $body-color;
+#quarto-sidebar .sidebar-item-text {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.sidebar-item-container a {
+  color: $sidebar-fg;
+
+  &:is(:hover, :focus-visible, :active) {
+    color: $brand-gray-300;
+  }
+}
+
+#quarto-sidebar .sidebar-item-text:is(:hover, :focus-visible),
+#quarto-margin-sidebar #TOC .nav-link:is(:hover, :focus-visible) {
   text-decoration: underline;
 }
 
-div.sidebar-item-container .active,
+div.sidebar-item-container a.active,
 #quarto-margin-sidebar #TOC .nav-link.active {
   color: $brand-gray-900;
   font-weight: bold;
@@ -73,6 +87,11 @@ div.sidebar-item-container .active,
 .course-meta {
   font-size: 1.2rem;
 
+  h2 {
+    margin-top: 0;
+    font-size: 2.4rem;
+  }
+
   ul { margin: 0; }
   li { margin-bottom: 0.25rem; }
 }
@@ -88,49 +107,31 @@ div.sidebar-item-container .active,
 }
 
 .front-image {
-  width: 96%;
+  width: 75%;
 
   @media (max-width: 575px) {
     width: 60%;
   }
 }
 
-/* Grid layout: por defecto el área central es muy angosta */
+// Mantener el ancho y la posición del contenido al navegar con o sin índice.
 @media (min-width: 992px) {
-    body.floating.fullcontent .page-columns {
-        display: grid;
-        gap: 0;
-        grid-template-columns:
-        [screen-start] 1.5em
-        [screen-start-inset] 2fr
-        [page-start] 50px
-        [page-start-inset] minmax(50px, 150px)
-        [body-start-outset] 50px
-        [body-start] 1.5em
-        [body-content-start] minmax(500px, 900px)
-        [body-content-end] 1.5em
-        [body-end body-end-outset page-end-inset page-end] 5fr
-        [screen-end-inset] 1.5em
-        [screen-end];
-    }
-
-    body.floating .page-columns {
-        display: grid;
-        gap: 0;
-        grid-template-columns:
-        [screen-start] 1.5em
-        [screen-start-inset] 5fr
-        [page-start] minmax(25px, 75px)
-        [page-start-inset] minmax(50px, 150px)
-        [body-start-outset] minmax(25px, 50px)
-        [body-start] 1.5em
-        [body-content-start] minmax(500px, calc(800px - 3em))
-        [body-content-end] 1.5em [body-end] minmax(25px, 75px)
-        [body-end-outset] minmax(50px, 150px)
-        [page-end-inset] minmax(25px, 50px)
-        [page-end] 5fr
-        [screen-end-inset] 1.5em
-        [screen-end];
-    }
+  body.floating.fullcontent .page-columns,
+  body.floating .page-columns {
+    grid-template-columns:
+      [screen-start] 1.5em
+      [screen-start-inset] 5fr
+      [page-start] 50px
+      [page-start-inset] clamp(150px, 16vw, 250px)
+      [body-start-outset] 50px
+      [body-start] 1.5em
+      [body-content-start] minmax(500px, calc(800px - 3em))
+      [body-content-end] 1.5em
+      [body-end] minmax(25px, 75px)
+      [body-end-outset] minmax(50px, 150px)
+      [page-end-inset] minmax(25px, 50px)
+      [page-end] 5fr
+      [screen-end-inset] 1.5em
+      [screen-end];
+  }
 }
-

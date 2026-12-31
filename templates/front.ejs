@@ -20,10 +20,10 @@
 %>
 
 <div class="grid">
-  <div class="g-col-12 <%= hasHeroImage ? "g-col-sm-8" : "" %> order-2 order-sm-1 text-sm-start">
+  <div class="g-col-12 <%= hasHeroImage ? "g-col-sm-6" : "" %> order-2 order-sm-1 text-sm-start">
     <div class="course-meta">
       <% if (data.name) { %>
-      <h1><%= data.name %></h1>
+      <h2><%= data.name %></h2>
       <% } %>
 
       <% if (metaEntries.length) { %>
@@ -41,7 +41,7 @@
   </div>
 
   <% if (hasHeroImage) { %>
-  <div class="g-col-12 g-col-sm-4 order-1 order-sm-2 d-flex justify-content-center align-items-center">
+  <div class="g-col-12 g-col-sm-6 order-1 order-sm-2 d-flex justify-content-center align-items-center">
     <img src="<%= data.hero_image %>" class="front-image" alt="">
   </div>
   <% } %>

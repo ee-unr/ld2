@@ -47,9 +47,10 @@ website:
         - informacion/calendario.qmd
         - informacion/bibliografia.qmd
     - title: Teoría
+      collapse-level: 1
       contents:
         - teoria/01_unidad.qmd
-        - text: Unidad 2
+        - section: Unidad 2
           contents:
             - teoria/02_unidad/01_apunte.ipynb
             - teoria/02_unidad/02_apunte.qmd
@@ -62,11 +63,12 @@ website:
         - proyectos/grupal.qmd
         - proyectos/individual.qmd
     - title: Recursos
+      collapse-level: 1
       contents:
-        - text: Ejemplos
+        - section: Ejemplos
           contents:
             - recursos/ejemplos/clases.qmd
-        - text: Tutoriales
+        - section: Tutoriales
           contents:
             - recursos/tutoriales/instalacion_python.qmd
 
